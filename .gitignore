@@ -1,0 +1,5 @@
+# Executáveis e arquivos gerados na compilação
+*.exe
+*.o
+*.out
+caixa_eletronico
