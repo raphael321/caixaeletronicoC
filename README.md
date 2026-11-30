@@ -1,4 +1,4 @@
-# Caixa Eletrônico — Orientado a Objetos em C
+# Caixa Eletrônico: Orientado a Objetos em C
 
 Sistema de caixa eletrônico com **Conta Corrente** e **Conta Poupança**, usando
 herança, classe abstrata, métodos virtuais e polimorfismo simulados em C.
